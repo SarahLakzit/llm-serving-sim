@@ -1,0 +1,19 @@
+test_decode_step (__main__.CostModelTests.test_decode_step) ... ok
+test_prefill (__main__.CostModelTests.test_prefill) ... ok
+test_same_seed_same_result (__main__.DeterminismTests.test_same_seed_same_result) ... ok
+test_summary_keys (__main__.DeterminismTests.test_summary_keys) ... ok
+test_continuous_admits_mid_flight (__main__.GoldenTimelineTests.test_continuous_admits_mid_flight) ... ok
+test_fcfs_one_at_a_time (__main__.GoldenTimelineTests.test_fcfs_one_at_a_time) ... ok
+test_kv_full_blocks_admission (__main__.GoldenTimelineTests.test_kv_full_blocks_admission) ... ok
+test_no_prefix_cache_without_policy (__main__.GoldenTimelineTests.test_no_prefix_cache_without_policy) ... ok
+test_oversized_request_rejected (__main__.GoldenTimelineTests.test_oversized_request_rejected) ... ok
+test_prefix_cache_skips_shared_prompt (__main__.GoldenTimelineTests.test_prefix_cache_skips_shared_prompt) ... ok
+test_static_batch_waits_and_finishes_together (__main__.GoldenTimelineTests.test_static_batch_waits_and_finishes_together) ... ok
+test_static_timeout_partial_batch (__main__.GoldenTimelineTests.test_static_timeout_partial_batch) ... ok
+test_pages_round_up (__main__.PagedKVTests.test_pages_round_up) ... ok
+test_reserve_release (__main__.PagedKVTests.test_reserve_release) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.004s
+
+OK

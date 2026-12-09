@@ -1,0 +1,15 @@
+config,offered_req_per_s,ttft_p95_ms,throughput_req_per_s,kv_util_mean
+small KV cache (4k tokens),0.5,21.37,0.396,0.118
+small KV cache (4k tokens),1,23.5,1.05,0.126
+small KV cache (4k tokens),2,24.88,1.942,0.18
+small KV cache (4k tokens),4,37.94,3.892,0.323
+small KV cache (4k tokens),8,2982.58,7.394,0.891
+small KV cache (4k tokens),16,58683.52,7.771,0.93
+small KV cache (4k tokens),32,176741.52,7.738,0.939
+large KV cache (32k tokens),0.5,21.37,0.396,0.015
+large KV cache (32k tokens),1,23.5,1.05,0.016
+large KV cache (32k tokens),2,24.88,1.942,0.022
+large KV cache (32k tokens),4,29.14,3.892,0.04
+large KV cache (32k tokens),8,38.59,7.394,0.111
+large KV cache (32k tokens),16,5242.47,14.117,0.652
+large KV cache (32k tokens),32,67623.17,14.289,0.718

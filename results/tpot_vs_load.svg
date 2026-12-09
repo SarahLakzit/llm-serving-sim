@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" font-family="Helvetica, Arial, sans-serif">
+<rect width="760" height="420" fill="white"/>
+<text x="380.0" y="26" text-anchor="middle" font-size="17" font-weight="bold">Time per output token vs offered load (simulated)</text>
+<line x1="70" y1="332.0" x2="740" y2="332.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="62" y="336.0" text-anchor="end" font-size="11" fill="#6b7280">1</text>
+<line x1="70" y1="190.0" x2="740" y2="190.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="62" y="194.0" text-anchor="end" font-size="11" fill="#6b7280">10</text>
+<line x1="70" y1="48.0" x2="740" y2="48.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="62" y="52.0" text-anchor="end" font-size="11" fill="#6b7280">100</text>
+<text x="70.0" y="350" text-anchor="middle" font-size="11" fill="#6b7280">0.5</text>
+<line x1="70.0" y1="332" x2="70.0" y2="337" stroke="#9ca3af"/>
+<text x="80.6" y="350" text-anchor="middle" font-size="11" fill="#6b7280">1</text>
+<line x1="80.6" y1="332" x2="80.6" y2="337" stroke="#9ca3af"/>
+<text x="101.9" y="350" text-anchor="middle" font-size="11" fill="#6b7280">2</text>
+<line x1="101.9" y1="332" x2="101.9" y2="337" stroke="#9ca3af"/>
+<text x="144.4" y="350" text-anchor="middle" font-size="11" fill="#6b7280">4</text>
+<line x1="144.4" y1="332" x2="144.4" y2="337" stroke="#9ca3af"/>
+<text x="229.5" y="350" text-anchor="middle" font-size="11" fill="#6b7280">8</text>
+<line x1="229.5" y1="332" x2="229.5" y2="337" stroke="#9ca3af"/>
+<text x="399.7" y="350" text-anchor="middle" font-size="11" fill="#6b7280">16</text>
+<line x1="399.7" y1="332" x2="399.7" y2="337" stroke="#9ca3af"/>
+<text x="740.0" y="350" text-anchor="middle" font-size="11" fill="#6b7280">32</text>
+<line x1="740.0" y1="332" x2="740.0" y2="337" stroke="#9ca3af"/>
+<line x1="70" y1="48" x2="70" y2="332" stroke="#111827"/>
+<line x1="70" y1="332" x2="740" y2="332" stroke="#111827"/>
+<text x="405.0" y="374" text-anchor="middle" font-size="13">offered load (requests/s)</text>
+<text x="18" y="190.0" text-anchor="middle" font-size="13" transform="rotate(-90 18 190.0)">TPOT p50 (model-ms, log scale)</text>
+<polyline points="70.0,199.2 80.6,199.4 101.9,199.3 144.4,199.3 229.5,199.4 399.7,199.3 740.0,199.3" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="70.0" cy="199.2" r="3.5" fill="#2563eb"/>
+<circle cx="80.6" cy="199.4" r="3.5" fill="#2563eb"/>
+<circle cx="101.9" cy="199.3" r="3.5" fill="#2563eb"/>
+<circle cx="144.4" cy="199.3" r="3.5" fill="#2563eb"/>
+<circle cx="229.5" cy="199.4" r="3.5" fill="#2563eb"/>
+<circle cx="399.7" cy="199.3" r="3.5" fill="#2563eb"/>
+<circle cx="740.0" cy="199.3" r="3.5" fill="#2563eb"/>
+<polyline points="70.0,199.1 80.6,199.1 101.9,194.5 144.4,183.4 229.5,178.5 399.7,178.4 740.0,178.5" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<circle cx="70.0" cy="199.1" r="3.5" fill="#dc2626"/>
+<circle cx="80.6" cy="199.1" r="3.5" fill="#dc2626"/>
+<circle cx="101.9" cy="194.5" r="3.5" fill="#dc2626"/>
+<circle cx="144.4" cy="183.4" r="3.5" fill="#dc2626"/>
+<circle cx="229.5" cy="178.5" r="3.5" fill="#dc2626"/>
+<circle cx="399.7" cy="178.4" r="3.5" fill="#dc2626"/>
+<circle cx="740.0" cy="178.5" r="3.5" fill="#dc2626"/>
+<polyline points="70.0,197.9 80.6,197.3 101.9,191.9 144.4,184.6 229.5,162.2 399.7,90.7 740.0,90.4" fill="none" stroke="#059669" stroke-width="2.5"/>
+<circle cx="70.0" cy="197.9" r="3.5" fill="#059669"/>
+<circle cx="80.6" cy="197.3" r="3.5" fill="#059669"/>
+<circle cx="101.9" cy="191.9" r="3.5" fill="#059669"/>
+<circle cx="144.4" cy="184.6" r="3.5" fill="#059669"/>
+<circle cx="229.5" cy="162.2" r="3.5" fill="#059669"/>
+<circle cx="399.7" cy="90.7" r="3.5" fill="#059669"/>
+<circle cx="740.0" cy="90.4" r="3.5" fill="#059669"/>
+<polyline points="70.0,197.9 80.6,197.5 101.9,192.6 144.4,186.3 229.5,166.7 399.7,97.6 740.0,94.9" fill="none" stroke="#d97706" stroke-width="2.5"/>
+<circle cx="70.0" cy="197.9" r="3.5" fill="#d97706"/>
+<circle cx="80.6" cy="197.5" r="3.5" fill="#d97706"/>
+<circle cx="101.9" cy="192.6" r="3.5" fill="#d97706"/>
+<circle cx="144.4" cy="186.3" r="3.5" fill="#d97706"/>
+<circle cx="229.5" cy="166.7" r="3.5" fill="#d97706"/>
+<circle cx="399.7" cy="97.6" r="3.5" fill="#d97706"/>
+<circle cx="740.0" cy="94.9" r="3.5" fill="#d97706"/>
+<rect x="80" y="53" width="12" height="12" fill="#2563eb" rx="2"/>
+<text x="98" y="64" font-size="12" fill="#111827">FCFS (no batching)</text>
+<rect x="80" y="73" width="12" height="12" fill="#dc2626" rx="2"/>
+<text x="98" y="84" font-size="12" fill="#111827">static batching (B=8)</text>
+<rect x="80" y="93" width="12" height="12" fill="#059669" rx="2"/>
+<text x="98" y="104" font-size="12" fill="#111827">continuous batching</text>
+<rect x="80" y="113" width="12" height="12" fill="#d97706" rx="2"/>
+<text x="98" y="124" font-size="12" fill="#111827">continuous + prefix cache</text>
+</svg>
